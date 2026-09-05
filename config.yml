@@ -1,0 +1,144 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# This line should *not* be indented under backend when using a custom domain;
+# uncomment only if your Netlify site URL differs from the one Identity is configured for.
+# site_domain: your-site-name.netlify.app
+
+local_backend: true
+
+publish_mode: simple
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+
+  # ------------------------------------------------------------------
+  # HERO — single file, home page hero section
+  # ------------------------------------------------------------------
+  - name: "hero"
+    label: "Hero Section"
+    files:
+      - file: "content/hero/hero.md"
+        name: "hero"
+        label: "Hero Content"
+        fields:
+          - { label: "Title (HTML allowed, e.g. wrap a word in <em></em>)", name: "title", widget: "string" }
+          - { label: "Subtitle", name: "subtitle", widget: "text" }
+          - { label: "Hero Card Quote", name: "quote", widget: "text" }
+          - { label: "Hero Card Quote Author", name: "quote_author", widget: "string" }
+          - { label: "Stat 1 Number", name: "stat1_number", widget: "string" }
+          - { label: "Stat 1 Label", name: "stat1_label", widget: "string" }
+          - { label: "Stat 2 Number", name: "stat2_number", widget: "string" }
+          - { label: "Stat 2 Label", name: "stat2_label", widget: "string" }
+          - { label: "Stat 3 Number", name: "stat3_number", widget: "string" }
+          - { label: "Stat 3 Label", name: "stat3_label", widget: "string" }
+
+  # ------------------------------------------------------------------
+  # METRICS — single file, "Our Impact" grid
+  # ------------------------------------------------------------------
+  - name: "metrics"
+    label: "Impact Metrics"
+    files:
+      - file: "content/metrics/metrics.md"
+        name: "metrics"
+        label: "Metrics"
+        fields:
+          - { label: "Students Number", name: "students", widget: "string" }
+          - { label: "Students Label", name: "students_label", widget: "string" }
+          - { label: "Schools Number", name: "schools", widget: "string" }
+          - { label: "Schools Label", name: "schools_label", widget: "string" }
+          - { label: "Trophies Number", name: "trophies", widget: "string" }
+          - { label: "Trophies Label", name: "trophies_label", widget: "string" }
+          - { label: "Events Number", name: "events", widget: "string" }
+          - { label: "Events Label", name: "events_label", widget: "string" }
+          - { label: "Years Number", name: "years", widget: "string" }
+          - { label: "Years Label", name: "years_label", widget: "string" }
+
+  # ------------------------------------------------------------------
+  # TESTIMONIALS — folder collection
+  # ------------------------------------------------------------------
+  - name: "testimonials"
+    label: "Testimonials"
+    folder: "content/testimonials"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Quote", name: "quote", widget: "text" }
+      - { label: "Author", name: "author", widget: "string" }
+      - { label: "Photo (filename only, image lives in site root)", name: "image", widget: "string", required: false }
+
+  # ------------------------------------------------------------------
+  # EVENTS — folder collection
+  # ------------------------------------------------------------------
+  - name: "events"
+    label: "Upcoming Events"
+    folder: "content/events"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Day", name: "day", widget: "string" }
+      - { label: "Month", name: "month", widget: "string" }
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Meta line", name: "meta", widget: "string" }
+      - { label: "Button Label", name: "link_label", widget: "string" }
+      - label: "Button Target Page"
+        name: "link_target"
+        widget: "select"
+        options: ["home", "about", "activities", "symposium", "members", "story", "contact"]
+      - label: "Button Style"
+        name: "button_style"
+        widget: "select"
+        options: ["btn-primary", "btn-dark", "btn-ghost"]
+
+  # ------------------------------------------------------------------
+  # TEAM — folder collection
+  # ------------------------------------------------------------------
+  - name: "team"
+    label: "Team Members"
+    folder: "content/team"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Name", name: "name", widget: "string" }
+      - { label: "Role", name: "role", widget: "string" }
+      - { label: "Bio", name: "bio", widget: "text" }
+      - { label: "Avatar Initials", name: "initials", widget: "string" }
+      - label: "Group"
+        name: "group"
+        widget: "select"
+        options: ["executives", "leads"]
+      - { label: "Sort Order", name: "order", widget: "number", value_type: "int" }
+
+  # ------------------------------------------------------------------
+  # TIMELINE — folder collection ("Our Story")
+  # ------------------------------------------------------------------
+  - name: "timeline"
+    label: "Our Story Timeline"
+    folder: "content/timeline"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Year / Date", name: "year", widget: "string" }
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Sort Order", name: "order", widget: "number", value_type: "int" }
+
+  # ------------------------------------------------------------------
+  # PROGRAMS — folder collection (Activities page program cards)
+  # ------------------------------------------------------------------
+  - name: "programs"
+    label: "Programs"
+    folder: "content/programs"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Program Name", name: "name", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - label: "Features"
+        name: "features"
+        widget: "list"
+        field: { label: "Feature", name: "feature", widget: "string" }
+      - { label: "Sort Order", name: "order", widget: "number", value_type: "int" }

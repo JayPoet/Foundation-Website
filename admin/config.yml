@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: YOUR-USERNAME/YOUR-REPO
+  repo: JayPoet/Foundation-Website
   branch: main
 media_folder: images
 public_folder: images

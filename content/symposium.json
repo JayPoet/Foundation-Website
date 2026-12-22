@@ -1,0 +1,53 @@
+{
+  "title": "Poetry Symposium 2026",
+  "intro": "A full day of readings, workshops, and performance — the Foundation's biggest stage for student poets. December 15, Gitts Hotel.",
+  "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=TheJjingoFoundation+Poetry+Symposium&dates=20261215T070000Z/20261215T140000Z&details=TJF+Poetry+Symposium+2026+at+Gitts+Hotel",
+  "schedule": [
+    {
+      "time": "8:30 AM",
+      "session": "Registration & Welcome Coffee",
+      "facilitator": "Programme Team"
+    },
+    {
+      "time": "9:15 AM",
+      "session": "Opening Ceremony & Keynote Reading",
+      "facilitator": "Jjingo Ham, Founder"
+    },
+    {
+      "time": "10:00 AM",
+      "session": "Workshop: Writing the Personal Poem",
+      "facilitator": "Alumni Poets Panel"
+    },
+    {
+      "time": "11:30 AM",
+      "session": "Workshop: Performance & Stage Presence",
+      "facilitator": "Public Speech Coaches"
+    },
+    {
+      "time": "1:00 PM",
+      "session": "Lunch & Open Mic",
+      "facilitator": "All Attendees"
+    },
+    {
+      "time": "2:15 PM",
+      "session": "Student Slam Competition (Heats)",
+      "facilitator": "Guest Judging Panel"
+    },
+    {
+      "time": "4:00 PM",
+      "session": "Slam Final & Awards",
+      "facilitator": "Guest Judging Panel"
+    },
+    {
+      "time": "5:00 PM",
+      "session": "Anthology Launch & Closing",
+      "facilitator": "Jjingo Ham, Founder"
+    }
+  ],
+  "sessions": [
+    "Writing the Personal Poem",
+    "Performance & Stage Presence",
+    "Student Slam Competition",
+    "Just attending to watch & support"
+  ]
+}

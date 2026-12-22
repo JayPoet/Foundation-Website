@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "name": "Debate Program",
+      "description": "A 9-month pathway from motions and case-building to regional and national championship rounds.",
+      "features": [
+        "British Parliamentary format",
+        "Weekly practice rounds",
+        "Termly inter-school tournaments"
+      ]
+    },
+    {
+      "name": "Poetry Program",
+      "description": "Page and spoken-word poetry workshops leading to the annual Symposium and student anthology.",
+      "features": [
+        "Weekly writing circles",
+        "Performance coaching",
+        "Published anthology entry"
+      ]
+    },
+    {
+      "name": "Public Speech Program",
+      "description": "From classroom presentations to keynote-style delivery, with a focus on voice, posture, and persuasion.",
+      "features": [
+        "Individual coaching sessions",
+        "Mock assemblies and Q&A",
+        "Graduation showcase event"
+      ]
+    }
+  ]
+}

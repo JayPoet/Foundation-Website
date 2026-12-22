@@ -1,0 +1,54 @@
+{
+  "executives": [
+    {
+      "initials": "JH",
+      "name": "Jjingo Ham",
+      "role": "Founder & CEO",
+      "bio": "Started the Foundation from a single after-school debate club in 2017."
+    },
+    {
+      "initials": "MR",
+      "name": "Menya Ramathan",
+      "role": "Programmes Director",
+      "bio": "Oversees curriculum design across all three disciplines."
+    },
+    {
+      "initials": "OT",
+      "name": "Odoi Titus",
+      "role": "Finance & Operations",
+      "bio": "Manages grants, partnerships, and day-to-day operations."
+    },
+    {
+      "initials": "AL",
+      "name": "Asianut Lynnette",
+      "role": "Head of Partnerships",
+      "bio": "Builds and maintains our network of partner schools."
+    }
+  ],
+  "leads": [
+    {
+      "initials": "KMP",
+      "name": "Kansiiime M. Prosper",
+      "role": "Debate Coach Lead",
+      "bio": "Former national debate champion, coaching since 2019."
+    },
+    {
+      "initials": "RK",
+      "name": "Ruth Kelly",
+      "role": "Poetry Program Lead",
+      "bio": "Published poet and editor of the annual student anthology."
+    },
+    {
+      "initials": "NM",
+      "name": "Ngonzi Mellan",
+      "role": "Public Speech Lead",
+      "bio": "Trains students for assemblies, MC work, and keynote delivery."
+    },
+    {
+      "initials": "BW",
+      "name": "Wotwali Jeremiah",
+      "role": "Alumni & Mentorship Lead",
+      "bio": "Connects graduating students with professional mentors."
+    }
+  ]
+}

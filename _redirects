@@ -1,5 +1,0 @@
-# Netlify Identity + Decap/Netlify CMS git-gateway auth redirect
-/admin/*  /admin/index.html  200
-
-# SPA fallback (the site itself is a single hash-routed page)
-/*  /index.html  200

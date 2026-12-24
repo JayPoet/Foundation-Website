@@ -1,19 +1,19 @@
 {
   "items": [
     {
-      "day": "14",
-      "month": "Nov",
-      "title": "Poetry Symposium 2026",
-      "meta": "Full-day · Kampala Community Hall · Open to all partner schools",
+      "day": "27th",
+      "month": "Jan",
+      "title": "Poetry Symposium 2027",
+      "meta": "Full-day · Online · Open to all High School Students",
       "link_label": "View & Register",
       "link_target": "symposium",
       "button_style": "btn-primary"
     },
     {
-      "day": "02",
-      "month": "Dec",
+      "day": "26th",
+      "month": "Jan",
       "title": "Creative Writing Bootcamp",
-      "meta": "5-day intensive · Foundation Learning Centre · Ages 13–19",
+      "meta": "1-day intensive · Foundation Learning Centre · Ages 13–19",
       "link_label": "Ask About Enrolling",
       "link_target": "contact",
       "button_style": "btn-dark"
